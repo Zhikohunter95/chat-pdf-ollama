@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+chroma_db/          # la base vectorial se regenera localmente
+*.pdf               # no subas PDFs privados
